@@ -1,12 +1,14 @@
 # Intelligent Artificialness
 
-Placeholder landing page built around the recovered motion reel.
+Landing page for Intelligent Artificialness (applied-AI practice, DC and NYC), with a motion reel behind the hero.
 
 ## Files
 
 - `index.html` - static landing page.
-- `animations.jsx` - recovered React scene source, using the slower final timing.
-- `vercel.json` - static Vercel settings.
+- `assets/reel.<hash>.js` - precompiled reel (React 18.3.1 production build bundled in).
+- `reel-src/` - reel source and build instructions (not deployed; see `.vercelignore`). The original `animations.jsx` is in git history before the 2026-12-14 redesign.
+- `vercel.json` - static Vercel settings, security and cache headers.
+- `local-automation.html`, `privacy-policy.html` - unchanged public app pages.
 
 ## Deployment
 
@@ -27,4 +29,4 @@ reason; that is expected and not a fault.
 - Source session: `~/.claude/projects/-Users-minibot/f4186bcc-b0fc-4d44-aace-b3a34de919d1.jsonl`
 - File-history source: `~/.claude/file-history/f4186bcc-b0fc-4d44-aace-b3a34de919d1/8edd711c0864723f@v2`
 - Timeline: 58.5 internal seconds, which plays as roughly 75 real seconds because of the 0.78x calm-clock; each of the five scenes holds for about 15 real seconds.
-- The page needs internet access for React/Babel/font CDN dependencies.
+- The page loads only Google Fonts from a third party; React is bundled, no Babel in the browser.
