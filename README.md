@@ -1,6 +1,6 @@
 # Intelligent Artificialness
 
-Landing page for Intelligent Artificialness (applied-AI practice, DC and NYC), with a motion reel behind the hero.
+Site for Intelligent Artificialness, a training and consulting company, with a motion reel behind the hero.
 
 ## Files
 
