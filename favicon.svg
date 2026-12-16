@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0a0a0a"/><rect x="0" y="52" width="64" height="12" fill="#1e1be0"/><text x="32" y="44" text-anchor="middle" font-family="Archivo Black, Arial Black, Arial, sans-serif" font-weight="900" font-size="38" fill="#e4ff3a">ai</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#143F36"/>
+  <rect x="15" y="20" width="8" height="28" rx="4" fill="#F4EFE6"/>
+  <circle cx="41" cy="34" r="12" stroke="#F4EFE6" stroke-width="4"/>
+  <circle cx="19" cy="14" r="3.1" fill="#E7B299"/>
+</svg>

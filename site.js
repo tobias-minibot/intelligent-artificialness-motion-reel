@@ -2,7 +2,7 @@
   var header = document.querySelector("[data-header]");
   var toggle = document.querySelector("[data-menu-toggle]");
   var menu = document.querySelector("[data-menu]");
-  var desktop = window.matchMedia("(min-width: 981px)");
+  var desktop = window.matchMedia("(min-width: 1101px)");
 
   function onScroll() {
     if (!header) return;
