@@ -3,3 +3,4 @@ reel-src/
 *.md
 .env*
 .vercel
+content-placeholders.html

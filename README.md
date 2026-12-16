@@ -1,14 +1,18 @@
 # Intelligent Artificialness
 
-Landing page for Intelligent Artificialness (applied-AI practice, DC and NYC), with a motion reel behind the hero.
+Site for Intelligent Artificialness, a training and consulting company, with a motion reel behind the hero.
 
 ## Files
 
-- `index.html` - static landing page.
+- `index.html` - practice homepage (hero reel, background, Diagnose / Build / Enable, contact).
+- `practice.html`, `diagnose.html`, `build.html`, `enable.html` - the three-step practice.
+- `responsible.html`, `about.html`, `contact.html`, `404.html` - supporting pages.
+- `site.css`, `site.js` - shared layout, menu, and header.
+- `content-placeholders.html` - unpublished section markup (client work, testimonials, team, news, and the rest). Not deployed; see `.vercelignore`.
 - `assets/reel.<hash>.js` - precompiled reel (React 18.3.1 production build bundled in).
 - `reel-src/` - reel source and build instructions (not deployed; see `.vercelignore`). The original `animations.jsx` is in git history before the 2026-12-14 redesign.
 - `vercel.json` - static Vercel settings, security and cache headers.
-- `local-automation.html`, `privacy-policy.html` - unchanged public app pages.
+- `local-automation.html`, `privacy-policy.html` - public app pages for the private Local Automation utility.
 
 ## Deployment
 
