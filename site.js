@@ -57,4 +57,22 @@
       if (!d.contains(e.target)) d.removeAttribute("open");
     });
   });
+
+  var form = document.getElementById("inquiry");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var data = new FormData(form);
+      var body = [
+        "Business or team: " + data.get("who"),
+        "",
+        "Workflow: " + data.get("workflow"),
+        "",
+        "Name: " + data.get("name"),
+        "Email: " + data.get("email")
+      ].join("\n");
+      window.location.href = "mailto:intelligentartificialness@gmail.com?subject=" +
+        encodeURIComponent("Inquiry") + "&body=" + encodeURIComponent(body);
+    });
+  }
 })();

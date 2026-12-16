@@ -33,99 +33,87 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="top" data-header>
       <div class="wrap bar">
-        <a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="40" height="40" alt=""><span class="brand-name"><span class="brand-full">Intelligent Artificialness</span><span class="brand-short" aria-hidden="true">IA</span></span></a>
+        <a class="brand" href="/"><img class="logo-mark" src="/logo.svg" width="52" height="40" alt=""><span class="wordmark">Intelligent Artificialness</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>Menu</button>
         <nav class="nav-desktop" aria-label="Primary"><details class="nav-sub">
         <summary>Services</summary>
         <div class="nav-sub-panel"><a href="/practice">Overview</a><a href="/diagnose">Diagnose</a><a href="/build">Build</a><a href="/enable">Enable</a></div>
       </details>
-      <a href="/responsible">Responsible</a>
+      <a href="/training">Training</a>
+      <a href="/responsible">Responsible AI</a>
       <a href="/about">About</a>
-      <a href="/contact">Contact</a></nav>
+      <a class="nav-cta" href="/contact">Contact</a></nav>
       </div>
       <nav id="site-menu" class="nav-mobile" aria-label="Primary" hidden data-menu><details class="nav-sub">
         <summary>Services</summary>
         <div class="nav-sub-panel"><a href="/practice">Overview</a><a href="/diagnose">Diagnose</a><a href="/build">Build</a><a href="/enable">Enable</a></div>
       </details>
-      <a href="/responsible">Responsible</a>
+      <a href="/training">Training</a>
+      <a href="/responsible">Responsible AI</a>
       <a href="/about">About</a>
-      <a href="/contact">Contact</a></nav>
+      <a class="nav-cta" href="/contact">Contact</a></nav>
     </header>
     <main id="main">
 
+
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-art" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span></div>
-        <div class="wrap">
-          <p class="kicker">Training and consulting &middot; DC &amp; NYC</p>
-          <h1 id="hero-title">Working AI, built with your team.</h1>
-          <p class="lead">We train the people who will run the work, and we consult on the workflows where AI earns its place. We build those workflows hands-on, as agentic systems and automations, with the teams who keep them. For owner-led businesses and growing teams.</p>
-          <div class="actions">
-            <a class="button primary" href="mailto:intelligentartificialness@gmail.com?subject=Inquiry">Tell us about one workflow</a>
-            <a class="button" href="#how">How it works</a>
+        <div class="wrap hero-grid">
+          <div>
+            <p class="kicker">Training and consulting &middot; DC &amp; NYC</p>
+            <h1 id="hero-title">Working AI, built with your team.</h1>
+            <p class="lead">We train the people who will run the work, and we consult on the workflows where AI earns its place. We build those workflows hands-on, as agentic systems and automations, with the teams who keep them. For owner-led businesses and growing teams.</p>
+            <div class="actions">
+              <a class="button primary" href="/contact">Tell us about one workflow</a>
+              <a class="button" href="#how">How it works</a>
+            </div>
           </div>
-          <nav class="hero-index" aria-label="Practice steps">
-            <a href="/diagnose"><span>01</span> Diagnose</a>
-            <a href="/build"><span>02</span> Build</a>
-            <a href="/enable"><span>03</span> Enable</a>
-          </nav>
+          <ol class="workflow">
+            <li><span class="stage inputs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="stage-label">Messy inputs</span></li>
+            <li><span class="stage"><span class="ring" aria-hidden="true"></span></span><span class="stage-label">AI step</span></li>
+            <li><span class="stage review" aria-hidden="true"><span class="stem"></span><span class="dot"></span></span><span class="stage-label">Human review</span></li>
+            <li><span class="stage"><span class="result" aria-hidden="true"><span class="ring"></span><span class="dot"></span></span></span><span class="stage-label">Finished result</span></li>
+          </ol>
         </div>
       </section>
 
-      <section class="block" id="company" aria-labelledby="company-title">
+      <section class="block" id="how" aria-labelledby="how-title">
         <div class="wrap">
-          <p class="kicker">The company</p>
-          <h2 id="company-title">Training and consulting.</h2>
-          <p class="intro">Intelligent Artificialness is a training and consulting company. We teach teams how agentic workflows and LLM tools work on real tasks, and we consult from the first workflow through a working pilot and the playbooks that keep it running.</p>
-          <div class="grid two">
-            <article class="card">
-              <span class="num">Training</span>
-              <h3>Teams learn it on real tasks.</h3>
-              <p>Workshops and briefings for teams, leadership, and community groups. Participants work on real tasks rather than watching slides. Enablement adds role-specific training, written playbooks, and responsible-use guidance.</p>
-            </article>
-            <article class="card">
-              <span class="num">Consulting</span>
-              <h3>A workflow, then a pilot.</h3>
-              <p>Use-case discovery and workflow mapping, a review of tools, data and risk, and a short plan that separates what to automate from what stays human. Then a pilot tested on real work, with guardrails, review points and data rules from the start.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="block paper" id="how" aria-labelledby="how-title">
-        <div class="wrap">
-          <p class="kicker">How we work</p>
+          <p class="kicker">Consulting</p>
           <h2 id="how-title">Diagnose. Build. Enable.</h2>
-          <p class="intro">Each engagement starts from a real workflow, is tested on your own work, and ends with people who know how to run and improve it.</p>
-          <a class="practice-row" href="/diagnose">
-            <span class="num">01</span>
-            <span><h3>Find the right work for AI.</h3><p>Use-case discovery and workflow mapping, a review of tools, data and risk, and a short plan that separates what to automate from what stays human.</p></span>
-            <span class="go">Diagnose</span>
+          <p class="intro">One workflow, from a short plan to a team that can run it.</p>
+          <a class="step-link" href="/diagnose">
+            <span class="motif motif-in" aria-hidden="true"><span class="inputs"><i></i><i></i><i></i><i></i><i></i></span></span>
+            <span><span class="step-kicker">Diagnose</span><h3>Find the right work for AI.</h3><p>Use-case discovery and workflow mapping, a review of tools, data and risk, and a short plan that separates what to automate from what stays human.</p></span>
+            <span class="go">Diagnose &rarr;</span>
           </a>
-          <a class="practice-row" href="/build">
-            <span class="num">02</span>
-            <span><h3>A working pilot, not a slide.</h3><p>We build and test it hands-on against your real work, with guardrails, review points and data rules built in from the start.</p></span>
-            <span class="go">Build</span>
+          <a class="step-link" href="/build">
+            <span class="motif motif-ai" aria-hidden="true"><span class="ring"></span></span>
+            <span><span class="step-kicker">Build</span><h3>A working pilot, not a slide.</h3><p>We build and test it hands-on against your real work, with guardrails, review points and data rules built in from the start. That includes intake pipelines, agent-assisted operations, and knowledge systems.</p></span>
+            <span class="go">Build &rarr;</span>
           </a>
-          <a class="practice-row" href="/enable">
-            <span class="num">03</span>
-            <span><h3>Your team runs it.</h3><p>Role-specific training, written playbooks and responsible-use guidance, then follow-up to measure adoption and adjust.</p></span>
-            <span class="go">Enable</span>
+          <a class="step-link" href="/enable">
+            <span class="motif motif-keep" aria-hidden="true"><span class="stem"></span><span class="dot"></span><span class="ring"></span></span>
+            <span><span class="step-kicker">Enable</span><h3>Your team runs it.</h3><p>Role-specific training, written playbooks and responsible-use guidance, then follow-up to measure adoption and adjust.</p></span>
+            <span class="go">Enable &rarr;</span>
           </a>
-          <p class="creds-foot"><a href="/practice">How we work, in one place &rarr;</a></p>
         </div>
       </section>
 
-      <section class="block alt" id="build" aria-labelledby="build-title">
-        <div class="wrap">
-          <p class="kicker">What we build</p>
-          <h2 id="build-title">Systems your team actually runs.</h2>
-          <p class="intro">Each one starts from a real workflow, is tested on your own work, and ends with people who know how to run and improve it.</p>
-          <div class="grid">
-            <article class="card"><h3>Intake-to-action pipelines</h3><p>Requests, messages, documents and forms are classified, extracted and routed into the next step, with a person reviewing the decisions that matter.</p></article>
-            <article class="card"><h3>Agent-assisted operations</h3><p>LLM agents that draft, check, schedule and follow up inside the tools you already use, with clear scopes, activity logs and human approval points.</p></article>
-            <article class="card"><h3>Knowledge systems</h3><p>Your policies, playbooks and past work organized so people and assistants can find and use them, with sources you can check.</p></article>
+      <section class="block train-band" id="training" aria-labelledby="training-title">
+        <div class="wrap split">
+          <div>
+            <p class="kicker">Training</p>
+            <h2 id="training-title">Hands-on sessions for teams and groups.</h2>
+            <p class="intro">Workshops and briefings for teams, leadership and community groups: how agentic workflows and LLM tools actually work, what to adopt first, and how to do it responsibly. Participants work on real tasks rather than watching slides. Sessions are arranged on request.</p>
+            <div class="stack-actions">
+              <a class="button primary" href="mailto:intelligentartificialness@gmail.com?subject=Workshop%20inquiry">Discuss a session</a>
+              <a class="button" href="/training">The training offer &rarr;</a>
+            </div>
           </div>
-          <p class="creds-foot"><a href="/build">How a pilot gets built &rarr;</a></p>
+          <div>
+            <span class="motif motif-keep" aria-hidden="true"><span class="stem"></span><span class="dot"></span><span class="ring"></span></span>
+            <p class="where">Half the company is teaching the people who will keep the work.</p>
+          </div>
         </div>
       </section>
 
@@ -141,32 +129,56 @@
         </div>
       </section>
 
-      <section class="block alt" id="workshops" aria-labelledby="workshops-title">
-        <div class="wrap split">
-          <div>
-            <p class="kicker">Workshops &amp; briefings</p>
-            <h2 id="workshops-title">Hands-on sessions for teams and groups.</h2>
-          </div>
-          <div>
-            <p class="intro" style="margin-top:0">Workshops and briefings for teams, leadership and community groups: how agentic workflows and LLM tools actually work, what to adopt first, and how to do it responsibly. Participants work on real tasks rather than watching slides. Sessions are arranged on request.</p>
-            <div class="stack-actions">
-              <a class="button primary" href="mailto:intelligentartificialness@gmail.com?subject=Workshop%20inquiry">Discuss a session</a>
-              <a class="button" href="/enable#workshops">Training and enablement</a>
-            </div>
+      <section class="block paper" id="examples" aria-labelledby="examples-title">
+        <div class="wrap">
+          <h2 id="examples-title">What a piece of the work can look like.</h2>
+          <p class="intro">These are examples of the kind of thing an engagement can leave behind. They are not client work.</p>
+          <div class="sheets">
+            <article class="sheet">
+              <span class="example-label">Example</span>
+              <h3>One-page guide</h3>
+              <ul>
+                <li>The one recurring job.</li>
+                <li>The tools already in use.</li>
+                <li>What we tried on last week's examples.</li>
+                <li>What a person still reviews.</li>
+                <li>How staff run it on their own.</li>
+              </ul>
+            </article>
+            <article class="sheet">
+              <span class="example-label">Example</span>
+              <h3>Workflow map</h3>
+              <ul>
+                <li>The requests, messages, or documents that arrive.</li>
+                <li>What the short plan says to automate.</li>
+                <li>What stays with a person.</li>
+                <li>The next step each item is routed to.</li>
+              </ul>
+            </article>
+            <article class="sheet">
+              <span class="example-label">Example</span>
+              <h3>Workshop outline</h3>
+              <ul>
+                <li>How an agentic workflow actually works.</li>
+                <li>What to adopt first.</li>
+                <li>How to do it responsibly.</li>
+                <li>A real task from the group, not a slide.</li>
+              </ul>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="block" id="distinct" aria-labelledby="distinct-title">
-        <div class="wrap">
-          <p class="kicker">How the work feels</p>
-          <h2 id="distinct-title">Built to stay with your team.</h2>
-          <div class="grid two">
-            <article class="card"><span class="num">01</span><h3>Tested on your work.</h3><p>Pilots are tested on your own work. The one-task start uses last week's real examples.</p></article>
-            <article class="card"><span class="num">02</span><h3>A person reviews what matters.</h3><p>Decisions that matter stay with a person. Agents run with clear scopes, activity logs and human approval points.</p></article>
-            <article class="card"><span class="num">03</span><h3>A guide your team keeps.</h3><p>Role-specific training and written playbooks. For a single task, a one-page guide so staff can run it on their own.</p></article>
-            <article class="card"><span class="num">04</span><h3>DC and New York City.</h3><p>We work in person in Washington, DC and New York City.</p></article>
+      <section class="block alt" id="where" aria-labelledby="where-title">
+        <div class="wrap where-line">
+          <div>
+            <h2 id="where-title">In person in Washington, DC and New York City.</h2>
+            <p>Guardrails, review points and data rules are part of the pilot. A person reviews the decisions that matter.</p>
           </div>
+          <p class="stack-actions">
+            <a class="linkout" href="/about">The point of view &rarr;</a>
+            <a class="linkout" href="/responsible">Responsible AI &rarr;</a>
+          </p>
         </div>
       </section>
 
@@ -177,49 +189,12 @@
         Birds on Mars equivalents: client logos, Referenzen, Kundenstimmen, Zahlen, Branchen.
       -->
 
-      <section class="block blue" id="responsible-home" aria-labelledby="responsible-title">
-        <div class="wrap split">
-          <div>
-            <p class="kicker">Responsible use</p>
-            <h2 id="responsible-title">Guardrails from the start.</h2>
-          </div>
-          <div>
-            <p class="intro" style="margin-top:0">Guardrails, review points and data rules are part of the pilot, not a later slide. Training includes responsible-use guidance, so teams can adopt what we build with confidence.</p>
-            <p class="creds-foot"><a href="/responsible">How responsible use shows up &rarr;</a></p>
-          </div>
-        </div>
-      </section>
-
-      <section class="block" id="about" aria-labelledby="about-title">
-        <div class="wrap split">
-          <div>
-            <p class="kicker">About</p>
-            <h2 id="about-title">Intelligent Artificialness</h2>
-            <p class="where">Training and consulting</p>
-          </div>
-          <div>
-            <p>Intelligent Artificialness is a training and consulting company for owner-led businesses and growing teams. We lead use-case discovery, workflow mapping, pilots, and operating-model design, and we build the systems with ChatGPT, Codex, and Claude Code. We design role-specific enablement and responsible-use guidance, so teams can adopt what we build with confidence.</p>
-            <p class="where">In person in Washington, DC and New York City.</p>
-            <a class="linkout" href="/about">About the company &rarr;</a>
-          </div>
-        </div>
-      </section>
-
       <section class="block paper" id="faq" aria-labelledby="faq-title">
         <div class="wrap">
           <p class="kicker">Questions</p>
           <h2 id="faq-title">Before you write.</h2>
-          <div class="faq"><details><summary>Who is this company for?</summary><p>Owner-led businesses and growing teams. We work in person in Washington, DC and New York City.</p></details><details><summary>How does an engagement run?</summary><p>In three steps. Diagnose is use-case discovery and workflow mapping, a review of tools, data and risk, and a short plan that separates what to automate from what stays human. Build is a working pilot we test on your real work, with guardrails, review points and data rules from the start. Enable is role-specific training, written playbooks and responsible-use guidance, then follow-up to measure adoption and adjust.</p></details><details><summary>Can we start with one task?</summary><p>Yes. For owner-led businesses, we pick the one recurring job that costs you the most time, build a simple workflow around it with the tools you already have, and test it on last week's real examples. You keep a one-page guide so you and your staff can run it on your own.</p></details><details><summary>Do you run workshops?</summary><p>Yes. Workshops and briefings for teams, leadership and community groups cover how agentic workflows and LLM tools actually work, what to adopt first, and how to do it responsibly. Participants work on real tasks rather than watching slides. Sessions are arranged on request.</p></details><details><summary>What kinds of systems do you build?</summary><p>Intake-to-action pipelines, where requests, messages, documents and forms are classified, extracted and routed, with a person reviewing the decisions that matter. Agent-assisted operations: LLM agents that draft, check, schedule and follow up inside the tools you already use, with clear scopes, activity logs and human approval points. Knowledge systems: your policies, playbooks and past work organized so people and assistants can find and use them, with sources you can check.</p></details><details><summary>How do you get in touch?</summary><p>Email intelligentartificialness@gmail.com with a few lines about your business or team and the workflow you'd like to improve. We'll reply and we'll see whether there's a useful fit.</p></details></div>
-        </div>
-      </section>
-
-      <section class="block" id="contact" aria-labelledby="contact-title">
-        <div class="wrap">
-          <p class="kicker">Contact</p>
-          <h2 id="contact-title">Tell us about one workflow.</h2>
-          <p class="intro">Send a few lines about your business or team and the workflow you'd like to improve. We'll reply and we'll see whether there's a useful fit.</p>
-          <a class="contact-mail" href="mailto:intelligentartificialness@gmail.com?subject=Inquiry">intelligentartificialness@gmail.com</a>
-          <p class="note">In person in Washington, DC and New York City.</p>
+          <div class="faq"><details><summary>Who is this company for?</summary><p>Owner-led businesses and growing teams. We work in person in Washington, DC and New York City.</p></details><details><summary>How does an engagement run?</summary><p>In three steps. Diagnose is use-case discovery and workflow mapping, a review of tools, data and risk, and a short plan that separates what to automate from what stays human. Build is a working pilot we test on your real work, with guardrails, review points and data rules from the start. Enable is role-specific training, written playbooks and responsible-use guidance, then follow-up to measure adoption and adjust.</p></details><details><summary>Can we start with one task?</summary><p>Yes. For owner-led businesses, we pick the one recurring job that costs you the most time, build a simple workflow around it with the tools you already have, and test it on last week's real examples. You keep a one-page guide so you and your staff can run it on your own.</p></details><details><summary>Do you run workshops?</summary><p>Yes. Workshops and briefings for teams, leadership and community groups cover how agentic workflows and LLM tools actually work, what to adopt first, and how to do it responsibly. Participants work on real tasks rather than watching slides. Sessions are arranged on request.</p></details><details><summary>What kinds of systems do you build?</summary><p>Intake-to-action pipelines, where requests, messages, documents and forms are classified, extracted and routed, with a person reviewing the decisions that matter. Agent-assisted operations: LLM agents that draft, check, schedule and follow up inside the tools you already use, with clear scopes, activity logs and human approval points. Knowledge systems: your policies, playbooks and past work organized so people and assistants can find and use them, with sources you can check.</p></details><details><summary>How do you get in touch?</summary><p>Use the form on the contact page, or email intelligentartificialness@gmail.com with a few lines about your business or team and the workflow you'd like to improve. We'll reply and we'll see whether there's a useful fit.</p></details></div>
+          <p class="note">Email <a class="mail-inline" href="mailto:intelligentartificialness@gmail.com?subject=Inquiry">intelligentartificialness@gmail.com</a></p>
         </div>
       </section>
 
@@ -227,7 +202,7 @@
     <footer>
       <div class="wrap foot-grid">
         <div class="foot-brand">
-          <p class="label foot-lockup"><img class="logo-mark" src="/logo.svg" width="36" height="36" alt=""><span>Intelligent Artificialness</span></p>
+          <p class="foot-lockup"><img class="logo-mark" src="/logo.svg" width="52" height="40" alt=""><span class="wordmark">Intelligent Artificialness</span></p>
           <p>Training and consulting. In person in Washington, DC and New York City.</p>
           <p><a href="mailto:intelligentartificialness@gmail.com?subject=Inquiry">intelligentartificialness@gmail.com</a></p>
         </div>
@@ -238,30 +213,28 @@
             <li><a href="/diagnose">Diagnose</a></li>
             <li><a href="/build">Build</a></li>
             <li><a href="/enable">Enable</a></li>
-            <li><a href="/responsible">Responsible use</a></li>
+            <li><a href="/training">Training</a></li>
+            <li><a href="/responsible">Responsible AI</a></li>
           </ul>
         </div>
         <div>
           <p class="label">Visit</p>
           <ul>
             <li><a href="/about">About</a></li>
-            <li><a href="/contact">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="label">Utility</p>
-          <ul>
-            <li><a href="/local-automation">Local Automation</a></li>
-            <li><a href="/privacy-policy">Local Automation privacy</a></li>
-            <!-- Trade database: hidden until a real URL exists.
-                 To show it, remove the hidden attribute and set href to that URL. -->
-            <li hidden data-trade-database><a href="#trade-database">Our trade database</a></li>
+            <li><a class="nav-cta" href="/contact">Contact</a></li>
           </ul>
         </div>
       </div>
-      <div class="wrap">
+      <div class="wrap legal-row">
+        <ul class="legal-links">
+          <li><a href="/local-automation">Local Automation</a></li>
+          <li><a href="/privacy-policy">Local Automation privacy</a></li>
+          <!-- Trade database: hidden until a real URL exists.
+               To show it, remove the hidden attribute and set href to that URL. -->
+          <li hidden data-trade-database><a href="#trade-database">Our trade database</a></li>
+        </ul>
         <p class="legal">&copy; Intelligent Artificialness. Training and consulting.</p>
-        <p class="legal">Not affiliated with OpenAI. Product names are trademarks of their respective owners.</p>
+        <p class="legal">Not affiliated with OpenAI or Anthropic. ChatGPT, Codex, and Claude Code are names of their respective owners.</p>
       </div>
     </footer>
     <script src="/site.js" defer></script>
